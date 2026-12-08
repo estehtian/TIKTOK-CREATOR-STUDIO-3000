@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b14">
+  <meta name="description" content="TIKTOK CREATOR STUDIO 3000 — workspace perencanaan dan pengelolaan konten kreator.">
+  <title>TIKTOK CREATOR STUDIO 3000</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview"><span class="brand-mark">T</span><span><strong>CREATOR STUDIO</strong><small>3000 / CONTROL CENTER</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#overview" data-view="overview">◈ <span>Ringkasan</span></a>
+        <a class="nav-link" href="#planner" data-view="planner">▤ <span>Studio Konten</span></a>
+        <a class="nav-link" href="#calendar" data-view="calendar">▦ <span>Kalender</span></a>
+        <a class="nav-link" href="#assistant" data-view="assistant">✧ <span>AI Assistant</span></a>
+        <a class="nav-link" href="#analytics" data-view="analytics">⌁ <span>Analitik</span></a>
+        <a class="nav-link" href="#integrations" data-view="integrations">⌘ <span>Integrasi</span></a>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span> LOCAL WORKSPACE <small>v0.1.0 · MVP</small></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">CREATOR OPERATIONS / INDONESIA</span><h1 id="page-title">Ringkasan</h1></div><div class="top-actions"><span class="local-pill">● Mode lokal</span><button class="avatar" aria-label="Profil">ET</button></div></header>
+      <section class="view active" id="overview">
+        <div class="hero"><div><span class="eyebrow">YOUR CREATOR COMMAND CENTER</span><h2>Rencanakan. Produksi.<br><em>Tumbuh konsisten.</em></h2><p>Kelola ide, draft, dan jadwal konten dari satu workspace.</p><a class="primary-btn" href="#planner" data-go="planner">＋ Buat konten</a></div><div class="hero-orb"><div class="orb-ring"></div><div class="orb-core">T<span>3000</span></div></div></div>
+        <div class="section-heading"><div><span class="eyebrow">WORKSPACE STATUS</span><h3>Ikhtisar aktivitas</h3></div><span class="muted" id="today-label"></span></div>
+        <div class="metric-grid">
+          <article class="metric-card"><span>Total draft</span><strong id="metric-drafts">0</strong><small>Konten tersimpan di browser ini</small></article>
+          <article class="metric-card"><span>Siap ditinjau</span><strong id="metric-review">0</strong><small>Menunggu pemeriksaan manual</small></article>
+          <article class="metric-card"><span>Terjadwal</span><strong id="metric-scheduled">0</strong><small>Rencana publikasi</small></article>
+          <article class="metric-card"><span>Dipublikasikan</span><strong id="metric-published">0</strong><small>Catatan manual, bukan sinkronisasi API</small></article>
+        </div>
+        <div class="two-col"><article class="panel"><div class="panel-head"><div><span class="eyebrow">RECENT WORK</span><h3>Konten terbaru</h3></div><a href="#planner" data-go="planner">Lihat semua →</a></div><div id="recent-list" class="empty-state">Belum ada konten. Mulai dengan membuat draft pertama.</div></article><article class="panel"><div class="panel-head"><div><span class="eyebrow">NEXT STEPS</span><h3>Checklist setup</h3></div><span class="tag">MVP</span></div><ul class="check-list"><li><span class="check">✓</span> Workspace konten lokal</li><li><span class="check">✓</span> Kalender editorial</li><li><span class="pending">○</span> Backend dan akun pengguna</li><li><span class="pending">○</span> OAuth TikTok resmi</li></ul></article></div>
+      </section>
+      <section class="view" id="planner"><div class="section-heading"><div><span class="eyebrow">CONTENT PIPELINE</span><h3>Studio Konten</h3><p class="muted">Buat dan kelola ide sampai siap ditinjau.</p></div><button class="primary-btn" id="new-content">＋ Draft baru</button></div><div class="panel form-panel" id="content-form" hidden><h3>Draft konten baru</h3><form id="draft-form"><label>Judul konten<input id="draft-title" required maxlength="100" placeholder="Contoh: 3 tips usaha kecil"></label><label>Kategori<select id="draft-category"><option>Hiburan</option><option>Bisnis</option><option>Teknologi</option><option>Edukasi</option><option>Fashion</option><option>Kuliner</option></select></label><label>Caption / catatan<textarea id="draft-caption" rows="3" placeholder="Tulis konsep, hook, atau caption..."></textarea></label><label>Status<select id="draft-status"><option value="Draft">Draft</option><option value="Review">Siap ditinjau</option><option value="Scheduled">Terjadwal</option></select></label><div class="form-actions"><button type="button" class="ghost-btn" id="cancel-form">Batal</button><button class="primary-btn" type="submit">Simpan draft</button></div></form></div><div class="panel"><div class="panel-head"><h3>Daftar konten</h3><span class="muted" id="content-count">0 item</span></div><div class="table-wrap"><table><thead><tr><th>Judul</th><th>Kategori</th><th>Status</th><th>Dibuat</th><th>Aksi</th></tr></thead><tbody id="content-table"><tr><td colspan="5" class="empty-state">Belum ada draft.</td></tr></tbody></table></div></div></section>
+      <section class="view" id="calendar"><div class="section-heading"><div><span class="eyebrow">EDITORIAL PLANNING</span><h3>Kalender konten</h3><p class="muted">Rencana mingguan. Jadwal belum dikirim ke TikTok.</p></div></div><div class="calendar-grid" id="calendar-grid"></div></section>
+      <section class="view" id="assistant"><div class="section-heading"><div><span class="eyebrow">IDEATION LAB</span><h3>AI Assistant</h3><p class="muted">Template prompt siap disalin ke penyedia AI pilihan Anda.</p></div></div><div class="panel assistant-panel"><label>Topik<input id="ai-topic" placeholder="Contoh: tips bisnis minuman"></label><label>Gaya konten<select id="ai-style"><option>Hiburan ringan</option><option>Edukatif</option><option>Storytelling</option><option>Promosi halus</option></select></label><label>Target penonton<input id="ai-audience" placeholder="Contoh: pemula usaha usia 18–30"></label><button class="primary-btn" id="generate-prompt">Buat prompt konten</button><div class="prompt-output" id="prompt-output">Prompt akan muncul di sini. Tidak ada permintaan AI eksternal yang dikirim dari aplikasi ini.</div><button class="ghost-btn" id="copy-prompt">Salin prompt</button></div></section>
+      <section class="view" id="analytics"><div class="section-heading"><div><span class="eyebrow">PERFORMANCE</span><h3>Analitik</h3><p class="muted">Belum terhubung ke data TikTok. Catat metrik secara manual untuk sementara.</p></div></div><div class="panel"><h3>Status analitik</h3><p class="muted">Sinkronisasi views, likes, comments, followers, dan performa video memerlukan API resmi, scope yang disetujui, serta proses autentikasi yang valid.</p><span class="tag warning">Belum terhubung</span></div></section>
+      <section class="view" id="integrations"><div class="section-heading"><div><span class="eyebrow">CONNECTED SERVICES</span><h3>Integrasi</h3></div></div><div class="integration-card"><div><strong>TikTok Developer Platform</strong><p>OAuth dan API resmi sesuai akses yang disetujui.</p></div><span class="tag warning">Belum dikonfigurasi</span></div><div class="integration-card"><div><strong>AI Provider</strong><p>Adapter server-side; API key tidak boleh ditaruh di browser.</p></div><span class="tag">Belum dikonfigurasi</span></div><div class="integration-card"><div><strong>Database & Media Storage</strong><p>Disiapkan pada milestone backend.</p></div><span class="tag">Tahap berikutnya</span></div><div class="notice">Jangan masukkan Client Secret, access token, atau kredensial privat ke file frontend maupun commit Git.</div></section>
+      <footer>© 2026 TIKTOK CREATOR STUDIO 3000 <span>Independent creator workspace · Not affiliated with TikTok</span></footer>
+    </main>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
